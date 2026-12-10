@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T03:17:08.446Z",
+  "generated_at": "2026-12-10T23:01:31.967Z",
   "scope": "Public endpoint headline/link/date metadata only; not desktop intelligence or complete desktop coverage",
   "records": [
     {
@@ -853,7 +853,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-063643f88c1f5dc7ae046889828618281ef55456014117bf1a52177f581dffa8"
@@ -868,7 +868,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-5fcc144824f2013e828e35b5c66d32e9e21dd85331a5be23008a35a1d5f09cc7"
@@ -883,7 +883,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-75b4e58834d9b55b59e9ebb4da0b2e6eba488039e7230cc39e848230bb9a2389"
@@ -898,7 +898,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-946e69b8dc264f3656e6877302f76629da7defde72e04e4eb8c0b4523e75924b"
@@ -913,7 +913,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-72af89708bd96b0fc3d45c14e2e61b5737a6a1706ae2a59208000869f6fbeba5"
@@ -928,7 +928,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-c40904f8a3e6993536b463f0b7304aac1ea974ddc4fa645f5f4025110acfa24c"
@@ -943,7 +943,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-94e1424dc41b59a566e6dc14e28c53cfb40624b13fc7106ba9741020bc00a6df"
@@ -958,7 +958,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-d7591ab242a1d2a54bbfada5c1062e726ff364d51a7a359feaed3817d27ce6fa"
@@ -973,7 +973,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-40a01e1afdd9fa9fb767976d27bd70e4350c0efaae479ff59780f700fc5c9fbd"
@@ -988,7 +988,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-31a769a240bc3833afa7d78d5bf4a50548e211b73d2cde2a9324691057da757f"
@@ -1003,7 +1003,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-f60ca2c581baf18bd3b91f10f5e3199a4d9f770eaca139f6417a9887b14fc244"
@@ -1018,7 +1018,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-7c3e23e90d1ea864060986d0180b8d7666e228590e0c43136c01acbaa1e83696"
@@ -1033,7 +1033,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-87fb29f486322e710b2f3cc7c208307ffdfebb9bd5a88eb48380a1847945f100"
@@ -1048,7 +1048,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-2c10ebc79f9e763599775b81e927a98fb92cc9faf10e0edd2805891f35badaaf"
@@ -1063,7 +1063,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-cd905b714773cf555cc474499f75073d77d698dc399621d036fa3d1ef76f3e9a"
@@ -1302,7 +1302,7 @@
       "connector": "Contract Pharma",
       "publisher": "Contract Pharma",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-f92cf2625338ae27e37cec60580fcb930b2764bb97f5b9dfaa53cdc2785fc9e2"
@@ -1317,7 +1317,7 @@
       "connector": "Contract Pharma",
       "publisher": "Contract Pharma",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-2d0ebbf7398386bcf2c250850df19ee17225143a31311cec920251b0095c8b68"
@@ -1332,7 +1332,7 @@
       "connector": "Contract Pharma",
       "publisher": "Contract Pharma",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-b5af185f1fcecd39d94dffb37abe7389a4486d8d4e7fa231ac64ecb1b9bf02a1"
@@ -1347,7 +1347,7 @@
       "connector": "Contract Pharma",
       "publisher": "Contract Pharma",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-1baaecddad8290ef9db16a20b70ed1fd6a1463fa9b66105135823045cf979e10"
@@ -1362,7 +1362,7 @@
       "connector": "Contract Pharma",
       "publisher": "Contract Pharma",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-573c22c1da749ca3c1e654e8449770f0a2ec2d3d15c5c59cea657ebb296949a4"
@@ -1377,7 +1377,7 @@
       "connector": "Contract Pharma",
       "publisher": "Contract Pharma",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-7566f12f8b4a74fd62822c61d65fce962390540031f98722a2c0d4c81b21ef45"
@@ -1392,7 +1392,7 @@
       "connector": "Contract Pharma",
       "publisher": "Contract Pharma",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-39db3e9cd831a92b28c3c049301726878cb1c350b06af16db96c07dacbf717a8"
@@ -1407,7 +1407,7 @@
       "connector": "Contract Pharma",
       "publisher": "Contract Pharma",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-41ec8abbedb9c9c6f1cacc0abc787efb3d1f90b567ea8d692ddd56adfde938d8"
@@ -1422,7 +1422,7 @@
       "connector": "Contract Pharma",
       "publisher": "Contract Pharma",
       "first_seen_at": "2026-11-10T18:20:40.062Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-32b85ca0e36df80a162bd5e377a65de4a2040c325227f34886268f94b707e60b"
@@ -1722,7 +1722,7 @@
       "connector": "FDA press releases",
       "publisher": "FDA press releases",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-01819746efef4dfbb74e220e1edf832ecdb618324064525de8d4b6d2d0f5bdb7"
@@ -1737,7 +1737,7 @@
       "connector": "FDA press releases",
       "publisher": "FDA press releases",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-ce082da7fcd7545db434e50ae2d432f6da7bebe7a04585f62e9cbf2e0ee3fa34"
@@ -1752,7 +1752,7 @@
       "connector": "FDA press releases",
       "publisher": "FDA press releases",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-916ca53110d8c57153bf65976990d82a4648f160ac71e4b99b1efc45c74d7c03"
@@ -1767,7 +1767,7 @@
       "connector": "FDA press releases",
       "publisher": "FDA press releases",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-4f300c857e7266c78b2116aa35a8c19a4d0a9c8dcf579175eb7b2dfd45a034ee"
@@ -1782,7 +1782,7 @@
       "connector": "FDA press releases",
       "publisher": "FDA press releases",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-ce9f6405bb9a22dc9d918d0c6178e94ba1a1740a26f4c6214c01082017e9565c"
@@ -1797,7 +1797,7 @@
       "connector": "FDA press releases",
       "publisher": "FDA press releases",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-f21452d48a207b28b4c4821fbe13eb7efa090d953f0b99469894769f72695e6e"
@@ -1812,7 +1812,7 @@
       "connector": "FDA press releases",
       "publisher": "FDA press releases",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-d13d305a3a18112855258389df90c378cd9fa811f531d2dccec5c3a2e3b03272"
@@ -1872,7 +1872,7 @@
       "connector": "FDA drug news",
       "publisher": "FDA drug news",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-718abaf4c295f84ea34430854183e84d20fa3f2d0300783c00b9550f219308db"
@@ -1880,14 +1880,14 @@
     {
       "title": "What's New Related to Drugs",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
-      "published_at": "2026-12-07T18:30:45.000Z",
+      "published_at": "2026-12-10T19:46:04.000Z",
       "updated_at": null,
       "kind": "fda",
       "publisher_country": "United States",
       "connector": "FDA drug news",
       "publisher": "FDA drug news",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-08T18:43:39.828Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-625714432de8f13555e18b93f8b56c039d9c3972ab2a2fd998c1b168809e610c"
@@ -1895,14 +1895,14 @@
     {
       "title": "Oncology (Cancer)/Hematologic Malignancies Approval Notifications",
       "url": "http://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications",
-      "published_at": "2026-12-03T16:12:33.000Z",
+      "published_at": "2026-12-10T19:43:07.000Z",
       "updated_at": null,
       "kind": "fda",
       "publisher_country": "United States",
       "connector": "FDA drug news",
       "publisher": "FDA drug news",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-04T20:57:43.941Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-567a657bdc207b8099d71c8303ffe943ae02f7505dde3d8008d65d191da3b00c"
@@ -2652,7 +2652,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-06460c853a9ad6dc90c0733313c1426709f84d4bfdafc575cfc3afda323efe79"
@@ -2667,7 +2667,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-1fa1288db98a00d134e43b7cbf4c2c4d72b207c323a8b9b9c8498d66e917ef88"
@@ -2697,7 +2697,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-7a940955e5c49006de5bcadb2607c525972a0a2b9064bd4e5478964ddd0de5af"
@@ -2826,13 +2826,13 @@
       "title": "Clinical investigations for medical devices",
       "url": "https://www.gov.uk/guidance/notify-mhra-about-a-clinical-investigation-for-a-medical-device",
       "published_at": null,
-      "updated_at": "2026-11-06T09:08:51.000Z",
+      "updated_at": "2026-12-10T10:22:38.000Z",
       "kind": "fda",
       "publisher_country": "United Kingdom",
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-11-12T07:22:26.772Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-1d05cbdfdf0db69286ba5fd0fe43676a74f83536715c97ef64ce53d8f57e9791"
@@ -3193,7 +3193,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-11-10T22:56:05.330Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-e43d8225857997e1cc03b8b7a989f289099046227d2907219445a19cb037437c"
     },
@@ -3238,7 +3238,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-11-11T06:39:55.494Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-e134ec3622dea98ab7e019aa3d6e8029e8bb7d5a23cb0a4bbdf8dd1b38f4f357"
     },
@@ -3342,7 +3342,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-11T13:46:36.060Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-9aaccd98acf5d438548de5136a95a6adca74907329f612ef30a727d585c26be8"
@@ -3447,7 +3447,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-12T07:22:26.772Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-588edb8abfc890077025655c2ce555ee95dbe991b84840e6c9837f44c19b214a"
@@ -3785,14 +3785,14 @@
     {
       "title": "Over-The-Counter Monograph Drug User Fee Program (OMUFA)",
       "url": "http://www.fda.gov/industry/fda-user-fee-programs/over-counter-monograph-drug-user-fee-program-omufa",
-      "published_at": "2026-12-02T17:33:01.000Z",
+      "published_at": "2026-12-10T17:56:58.000Z",
       "updated_at": null,
       "kind": "fda",
       "publisher_country": "United States",
       "connector": "FDA drug news",
       "publisher": "FDA drug news",
       "first_seen_at": "2026-11-12T20:03:48.539Z",
-      "ingested_at": "2026-12-04T08:00:40.080Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-a711c7deb70ecb1a80dd6e1cd00316084a9169e74d3e382705ba7dd3013f8db6"
@@ -4827,7 +4827,7 @@
       "connector": "EMA news",
       "publisher": "EMA news",
       "first_seen_at": "2026-11-13T19:49:45.685Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-db05d009bc29e50e997c656a71eb28ab35a4fc9915cac2e51d3e3d844251b830"
@@ -4842,7 +4842,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-11-13T19:49:45.685Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-6f4c1be40c937296f739c61a0e241aad4d95138d9927108b50ed1a56ec15ba81"
@@ -5818,7 +5818,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-11-17T08:04:05.141Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-91dfc5a42d276edf416455ea160b675018a3d6aeb024abc4e1fe16c5bfb2bc54"
     },
@@ -5833,7 +5833,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-11-17T08:04:05.141Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-753a3923a6d497693cd2717301b84ff50836936f76ffc81574f004786cafad91"
     },
@@ -5848,7 +5848,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-11-17T08:04:05.141Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-77e66e5ac94950e61cc38c17c276b121a9e10379c3ea07a0a4548f2b2b14ce2a"
     },
@@ -5863,7 +5863,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-11-17T08:04:05.141Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-9269c84ce224e5185b8680c68aa834148cf543e66a7ac28d3025d22ed2181748"
     },
@@ -5878,7 +5878,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-11-17T08:04:05.141Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-7cc99000f6b347bcecbd0dd249e249a8f0ec8b623c69b91029ca4b9708c95355"
     },
@@ -6042,7 +6042,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-17T21:02:07.498Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-dea13f1fd217dd2c369019b8181e97b908ef8662029e99ece9f5398878c0509c"
@@ -6192,7 +6192,7 @@
       "connector": "FDA press releases",
       "publisher": "FDA press releases",
       "first_seen_at": "2026-11-17T21:02:07.498Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-c691a9af2620c660053a208c78e8a6236c13209cb2ce0cf39fa2a7425a3970cf"
@@ -6207,7 +6207,7 @@
       "connector": "FDA press releases",
       "publisher": "FDA press releases",
       "first_seen_at": "2026-11-17T21:02:07.498Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-81cfeb5effb94415aea32313ca7f764f3339f9458ef220b0743a68200aa214f2"
@@ -6747,7 +6747,7 @@
       "connector": "EMA news",
       "publisher": "EMA news",
       "first_seen_at": "2026-11-17T21:02:07.498Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-0e9edc90f1ac02d9cee51d3ea74acc8177d92b63a2b8aade5831eea0322e655b"
@@ -6853,7 +6853,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-11-18T07:39:43.533Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-c72c9039e933254010768501765eb86a7ce7c370a13364deb7d49d4ea2f53b39"
     },
@@ -7040,14 +7040,14 @@
     {
       "title": "Drug Alerts and Statements",
       "url": "http://www.fda.gov/drugs/drug-safety-and-availability/drug-alerts-and-statements",
-      "published_at": "2026-11-23T18:01:26.000Z",
+      "published_at": "2026-12-10T19:37:48.000Z",
       "updated_at": null,
       "kind": "fda",
       "publisher_country": "United States",
       "connector": "FDA drug news",
       "publisher": "FDA drug news",
       "first_seen_at": "2026-11-18T20:40:34.279Z",
-      "ingested_at": "2026-11-24T10:02:31.426Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-65b7066201a76f642670dd05fc8609b408f9a9360e2b9460ae3883142c344691"
@@ -7287,7 +7287,7 @@
       "connector": "FDA press releases",
       "publisher": "FDA press releases",
       "first_seen_at": "2026-11-19T07:36:06.037Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-f708a65a79aa0b1902b884b339f81ca806eeb3e962998ed4287dd669645f5e8e"
@@ -7347,7 +7347,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-19T20:45:22.885Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-484a5a680115e65b002b1a8a45b753d3317e2d9354a845e508ae7d8ada12638e"
@@ -7377,7 +7377,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-19T20:45:22.885Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-b055d693f64c5fc35d0c69cd725ed4e57086158a580ed1439d8d8b348f792247"
@@ -7737,7 +7737,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-20T07:27:25.869Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-6a0e324afc343cf5587bd749e7cddea13812a8cb29c5f200cf2a74109070803b"
@@ -7752,7 +7752,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-20T07:27:25.869Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-570bf9a1a28a44bfa83bf2b7ee490d5f02fd3a365a845745c71451a024a61840"
@@ -8472,7 +8472,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-21T07:21:20.829Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-41a030980de32c30b25374c685f9b3c423d865d619dbb27a96eb0a02003f82bb"
@@ -8487,7 +8487,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-21T07:21:20.829Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-477001807ff35251c92dfab4405083fce21b2b963e12189d0834efe88be1991e"
@@ -8772,7 +8772,7 @@
       "connector": "FDA press releases",
       "publisher": "FDA press releases",
       "first_seen_at": "2026-11-24T00:00:03.252Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-30a48a331475b34f8a16d41ca4afe0934a5eef858b4c721d178a322a31bd21bd"
@@ -9282,7 +9282,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-11-24T22:33:53.161Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-f3e675412689a842e7274d00223ac390ddd98695a1dd2fd93a75ac4478e22215"
@@ -9402,7 +9402,7 @@
       "connector": "FDA recalls",
       "publisher": "FDA recalls",
       "first_seen_at": "2026-11-24T22:33:53.161Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-b992a50943c00382dfb2283b717bfa414ab40b837ce02e83c7faee474a7a2af4"
@@ -9867,7 +9867,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-25T08:46:32.976Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-4e924f2211efe6e675a53d9bd3252317a55179717d9b1d3c195604f2ee4cab43"
@@ -9882,7 +9882,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-25T08:46:32.976Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-75f7671ce8af6d6081fff9b3549f53f3a541d8c9e613b58a5fd3166ec4c91deb"
@@ -9897,7 +9897,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-25T08:46:32.976Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-e3d085a58f55f9d70cf5c60b73473f7fc4560fd8e5fa50c0dd1244740d705723"
@@ -9913,7 +9913,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-11-25T08:46:32.976Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-705ffc67decb383884850125813598f4df4cfa087035a0aa0b75b51d12620220"
     },
@@ -9928,7 +9928,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-11-25T08:46:32.976Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-1d874249c6af907b98872a5f910d275820b999275663a0f0b8e2cd010f1e6e2b"
     },
@@ -9943,7 +9943,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-11-25T08:46:32.976Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-022d24a4433e4c8a39aa22ee964d45c6961baaf2a4de254140f16e64f7998cae"
     },
@@ -9958,7 +9958,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-11-25T08:46:32.976Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-59fc42de2c89b46875e405acc20ed1d87caf4bcc5da8978e3fa8ec0af4b8efab"
     },
@@ -10662,7 +10662,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-26T08:32:51.338Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-35a3e16a96e7113a0358ad6adf4400709349f8dcbb38941e655dd6ea4dd8f52c"
@@ -10677,7 +10677,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-26T08:32:51.338Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-10a16edce49aa3f370bb22f5d790650a31189b648073e63a9787f879de80f22d"
@@ -11082,7 +11082,7 @@
       "connector": "EMA news",
       "publisher": "EMA news",
       "first_seen_at": "2026-11-27T21:26:03.894Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-456a5f0d9d14c0deb49c19bfb8d6f433dc7cf2ab868f2aa6d977af4c4349cdac"
@@ -11097,7 +11097,7 @@
       "connector": "EMA news",
       "publisher": "EMA news",
       "first_seen_at": "2026-11-27T21:26:03.894Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-f428b7f88adbac34040aec1c55d9cb1b5ee03c915e874a5a01816533996d6955"
@@ -11112,7 +11112,7 @@
       "connector": "EMA news",
       "publisher": "EMA news",
       "first_seen_at": "2026-11-27T21:26:03.894Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-c25bcf405443fffefd503f7dcee3e670428b718517678b36d0439c6148384f48"
@@ -11173,7 +11173,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-11-27T21:26:03.894Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-786abbb3b5a795fc7579d368f557aafcc4ffdecd1a45bc80358a53dae48f8de1"
     },
@@ -11248,7 +11248,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-11-27T21:26:03.894Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-2194f1c7b8e49bf56954a335809d781fe0fe34c3df74148f2769236503f9f301"
     },
@@ -11322,7 +11322,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-28T07:59:03.050Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-44752db200d6e581c8ec4858b96f8c2ecacac6a6bf401498cd890e96cafa5840"
@@ -11337,7 +11337,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-28T07:59:03.050Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-0face7ffd204b15c92497630bd066c4317c23fab0f4efdff4d9ae1c5658bde9a"
@@ -11352,7 +11352,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-28T07:59:03.050Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-f3626a43d4d3aa173964db451ba57e1a7cb2fb729f09b23ae862c06e3f9ea495"
@@ -11367,7 +11367,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-28T07:59:03.050Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-9895a7d726661b8a852f8e958f9d4ecf8c1fe1e0569ae9dcc927ba2c15cbca46"
@@ -11382,7 +11382,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-28T07:59:03.050Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-2ac0f51246a6f260a03b81b90c312aab441d3d6ab740d46fcb866edd083f6c5a"
@@ -11397,7 +11397,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-28T07:59:03.050Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-722c73beef96da98286034d7b19c3630d07c5a8daa2f24d06e851f178b7b23eb"
@@ -11412,7 +11412,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-11-28T07:59:03.050Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-cf8ca508c8600274793436c3a3d655dd4320982cace8dc1a69f1ff0477b44526"
@@ -11427,7 +11427,7 @@
       "connector": "FDA recalls",
       "publisher": "FDA recalls",
       "first_seen_at": "2026-11-28T07:59:03.050Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-72b0b5f685e5d7cbc775e87c5e8de24c98f7cbe64a535ec00d1f2e29a561e6c9"
@@ -11503,7 +11503,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-12-01T02:29:48.507Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-a24440e0dd9f8ede14c3b3ef678046aa0c4a1bbf5c6640d35ac4a38bd1b19f0d"
     },
@@ -11518,7 +11518,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-12-01T02:29:48.507Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-56a30c7389472654ae0143057283d3a785b651c106a101fdedeb9f604630f419"
     },
@@ -11533,7 +11533,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-12-01T02:29:48.507Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-756bf8fb4295f17737f7149ab5210edcacbab3d766215550ad6ae81601ebd0a3"
     },
@@ -11548,7 +11548,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-12-01T02:29:48.507Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-de2c87c8587419460751f9e40832acf37aa2632623a7bcb7ac86b927a654f6c2"
     },
@@ -11563,7 +11563,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-12-01T02:29:48.507Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-61dd9817ca66a6479be77c23065de7539a61d9c4a945080dc114778d22c6a784"
     },
@@ -11578,7 +11578,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-12-01T02:29:48.507Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-209a377a77390d10283e2331fb83510fb9fc35ae3d2c42083f598944f132d232"
     },
@@ -11593,7 +11593,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-12-01T02:29:48.507Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-af5aa589e0accc2f2ac6004c0d3903b1d88ef4481956a2cf7c64f355db08167d"
     },
@@ -11608,7 +11608,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-12-01T02:29:48.507Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-6b2b0d612cffd4c3328bccd15523f0456e3f6aab212d275f53b55be1edc86357"
     },
@@ -11622,7 +11622,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-12-01T02:29:48.507Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-87b3c9958cb4c1ffa24c6875bb693a6eeda1160a6df6544ae1a7e910231b64d5"
@@ -11735,14 +11735,14 @@
     {
       "title": "FDA Pediatric Safety Communications",
       "url": "http://www.fda.gov/science-research/pediatrics/fda-pediatric-safety-communications",
-      "published_at": "2026-11-30T18:42:19.000Z",
+      "published_at": "2026-12-10T18:17:15.000Z",
       "updated_at": null,
       "kind": "fda",
       "publisher_country": "United States",
       "connector": "FDA drug news",
       "publisher": "FDA drug news",
       "first_seen_at": "2026-12-01T02:29:48.507Z",
-      "ingested_at": "2026-12-02T02:56:17.106Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-8480168b3503d3971f01548b91cefe042d2ff157ad7a69231a8ac0915b89ef35"
@@ -11832,7 +11832,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-de7ab518a187463168cf75a143f0c99e9bf479ecc2a23e030b3c99d441c6a0a4"
@@ -12102,7 +12102,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-9a0c2c23bf7ee59c8d96391e8985ca744f197dfe6c583a76f869d5b4a44e9d6c"
@@ -12117,7 +12117,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-c50134b633a0966c304a496f0278e48ac04a599e7ff643412135c84ad41cec9a"
@@ -12132,7 +12132,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-0a3564d4da3a8ff3de41a4bb3b604e3bb5eda093f31b1805e8aa535c593b14f0"
@@ -12147,7 +12147,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-8628dcfd55a7413f612a60d7355d111f8d0871ce3740cbf337b138d6e3ebe664"
@@ -12162,7 +12162,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-cc7dbb6225cc2c8e36fc31852d568c39e9a4a4496de9768c996d2f5ccd05201d"
@@ -12177,7 +12177,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-3f1b287e7b8bd342db1ebc5a18ae46ca0d293103407f613824f61dd27b935e37"
@@ -12192,7 +12192,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-e111f961f31a9b6a18aae488fb535211274bdd0ffe70e0c230cbef819755aa3a"
@@ -12207,7 +12207,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-9b75f5778e8cf0083044707e32ea1186ce8224f1e078c732c5621fdaeb0f45c2"
@@ -12222,7 +12222,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-e769bfe9c9ce634d3e9f237980fbfd09c7e61714a188180ad1c6182cdaec743d"
@@ -12237,7 +12237,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-4f09423f1ad6da9745e06aa7a819c153dced8e4cd42fa528115ccc3f0c0559e9"
@@ -12252,7 +12252,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-36368866c0360c7c47ccab4ce7e194d138d0d40eff99ea128933895df0bed164"
@@ -12267,7 +12267,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-3dcd936201923d83c5f31ad83f2ed47c8ff83a5afc0f9672421fc8867fffcb44"
@@ -12282,7 +12282,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-6b2bf68ffdc53a3de8bac42d7e741659c8c4348df10178f51ccecf2b3452db97"
@@ -12297,7 +12297,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-4bb53fb0ee84868b4e958331953f2ee552cce3e5658cc735f755a845755d7f92"
@@ -12312,7 +12312,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-8cd5d5bd145472c5c2724c304736844cf586b127e8600b86380d9e7978ee1a55"
@@ -12327,7 +12327,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-f0443424afe491d02ff26830b9dc291b82abfd065335ed21f38de975efc180df"
@@ -12342,7 +12342,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-7e0393da9afc5b18a0aca4fc1b34b319da268352de971d4bcc57bae0e2c15873"
@@ -12357,7 +12357,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-4970cde18ec5619ecb43581b1c7ee866d03a17141a5f328d1cda6792b32894a2"
@@ -12372,7 +12372,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-55d209dc40398b5b0c761f9fa10086edf4ba17468d6fa4d8b3f4e5df6e9f387d"
@@ -12403,7 +12403,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-4707ac2678abc60fd99bd7b328dd5e5eb22b57bb03872629bfc86fdd3470dfd3"
     },
@@ -12418,7 +12418,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-daa24c73b4766acbcb33a7f838cdcf50985790b0aac398f6df47d7555163a3e8"
     },
@@ -12433,7 +12433,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-641c1dbd0542e6f179204bbb7f6038397e08db75ec008ddc7294cd6d4664c1b3"
     },
@@ -12448,7 +12448,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-29c2ff0d9c43a9f86023892cc42299e85824990bed018e0191e9e0264aace9f1"
     },
@@ -12463,7 +12463,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-36599bd7f6e8f019f14c9f297e8b3d261a8a9ff420e9aa2510100e2b16311dd0"
     },
@@ -12478,7 +12478,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-02T02:56:17.106Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-f8d54cb0931e9e266f3520bce3f70d35e8e2bd5c995ed35e9555357e76314601"
     },
@@ -12492,7 +12492,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-03T07:44:09.464Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-67f7d8beebf39b4da8585f9ed7d1c9bf1b3468f4fcfc3a404f8de5f5a443f0d1"
@@ -12507,7 +12507,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-03T07:44:09.464Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-5d73e5197d92af5fc209ecdaa72410f26136a16416fd8a6cef4a8d404df37564"
@@ -12522,7 +12522,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-03T07:44:09.464Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-c386a39c7f486941405eee299ee9526967c5747f5f0564b469b89d3fd357c2b1"
@@ -12537,7 +12537,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-03T07:44:09.464Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-9c534491cfe635e3761c67eb9f50f754b4eb096ad30c9cc210074ee660c326df"
@@ -12552,7 +12552,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-03T07:44:09.464Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-d4ea0a97bf82081717b2a16516d327557cab7ad62a50c8164069154dec890de2"
@@ -12567,7 +12567,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-12-03T07:44:09.464Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-268a523fefac83308d3bf9aa8026e2782ac35af137b61dc6a5c9d4c29b95e33d"
@@ -12582,7 +12582,7 @@
       "connector": "Fierce Pharma manufacturing",
       "publisher": "Fierce Pharma manufacturing",
       "first_seen_at": "2026-12-03T07:44:09.464Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-a4ebbdd4f042cec8593722ffaca1ae04e6703b042ed00468fef4a2542dc85295"
@@ -12898,7 +12898,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-03T07:44:09.464Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-6db71a2f6854a8f8b96088f76fce067dba4e1b5e4fb016708cd7715542736c7c"
     },
@@ -12913,7 +12913,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-03T07:44:09.464Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-adf8990879d90ea7fa57407adaf6dbb136de20a3f73a7123098612af69f1703d"
     },
@@ -12928,7 +12928,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-03T07:44:09.464Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-b7389c76dd0adaf22accdf36b21d88666c8935469620e5f985aff3604363c682"
     },
@@ -12943,7 +12943,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-03T07:44:09.464Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-a29b24df9e926af90c550462c1998cd1ca3d880971e888ad37397342e1aba7bd"
     },
@@ -12958,7 +12958,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-03T07:44:09.464Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-189eb8a88a279e4b56b4888d79feaa05f5e7c13a6ccf26d98486ed9573ef707b"
     },
@@ -12973,7 +12973,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-03T07:44:09.464Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-96d49eefcb8c0a75b64bc8e10ae169619367908dca70a5b650612ae4355eafe4"
     },
@@ -12987,7 +12987,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-04T08:00:40.080Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-00af839b07bfd2320db6b5b6b9632d6797d48bd980be652d53b9ee3fe09efd3d"
@@ -13002,7 +13002,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-04T08:00:40.080Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-0e9549a6a1af648ed5a95020e710e0ee8af329166779aa67d770a4a31c804ef3"
@@ -13017,7 +13017,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-04T08:00:40.080Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-dc0a9fb6586a79c0b52dda1cc705a933ab098c2d0ea562987ca234fb5019b3fb"
@@ -13032,7 +13032,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-04T08:00:40.080Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-31ebcaf281ed3e177dcb66e1a9bbe981708a1c708082086e753f9d9222d4d1da"
@@ -13047,7 +13047,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-04T08:00:40.080Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-0f3f7c725a164ab8aa02ac55faf38ce78073c29c6331e1c8c671822010e79fb1"
@@ -13062,7 +13062,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-04T08:00:40.080Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-20f05dd87910a91399da11d1b9ffedac37594be088f01c1f26dfb638b3e25f24"
@@ -13077,7 +13077,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-04T08:00:40.080Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-cf89b5c834a2a83cf28a161ed31fb489d9e146e51c129fa06c7fa70150b50010"
@@ -13175,14 +13175,14 @@
     {
       "title": "Non-Compliance Letters under 505B(d)(1) of the Federal Food, Drug, and Cosmetic Act",
       "url": "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/non-compliance-letters-under-505bd1-federal-food-drug-and-cosmetic-act",
-      "published_at": "2026-12-03T21:01:30.000Z",
+      "published_at": "2026-12-10T20:15:24.000Z",
       "updated_at": null,
       "kind": "fda",
       "publisher_country": "United States",
       "connector": "FDA drug news",
       "publisher": "FDA drug news",
       "first_seen_at": "2026-12-04T08:00:40.080Z",
-      "ingested_at": "2026-12-07T08:29:43.963Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-3c1c168b7d510ad5269cbc7874e098a614b4b848acb6feba206dba1120c8a9ec"
@@ -13332,7 +13332,7 @@
       "connector": "FDA inspection records",
       "publisher": "FDA inspection records",
       "first_seen_at": "2026-12-04T08:00:40.080Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-f85041ca6373f7acc571dea0563f24763c5bbfa2ab3625a28471225599df317d"
@@ -13347,7 +13347,7 @@
       "connector": "EMA news",
       "publisher": "EMA news",
       "first_seen_at": "2026-12-04T08:00:40.080Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-060c3a778966b7bf6e1d2618b83f1e4be172b84fcd269b67c49510615ea1a209"
@@ -13422,7 +13422,7 @@
       "connector": "Fierce Pharma",
       "publisher": "Fierce Pharma",
       "first_seen_at": "2026-12-04T20:57:43.941Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-4259ae1b1862e53861f37de44cd4e010f02a2e9ec4a2bfee0740943e04558465"
@@ -13437,7 +13437,7 @@
       "connector": "Fierce Pharma",
       "publisher": "Fierce Pharma",
       "first_seen_at": "2026-12-04T20:57:43.941Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-86742e34241f371aed59a1ce60467e3a81cef2ee2e6ee449d9f7331eb713b61d"
@@ -13587,7 +13587,7 @@
       "connector": "EMA news",
       "publisher": "EMA news",
       "first_seen_at": "2026-12-04T20:57:43.941Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-c3ff677a9e967819543feecdc40052cbf36d88d274587aed6874624da32acae8"
@@ -13602,7 +13602,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-04T20:57:43.941Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-1b9e96ffa01c9597313ce6601d737510446f19f7dc5a44d5d289070b69337b6f"
@@ -13632,7 +13632,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-04T20:57:43.941Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-e9be89553fd0fef31444dda1682e35e0f6b946ea3cd6e9f3b18fd834ac521ef1"
@@ -13648,7 +13648,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-04T20:57:43.941Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-896a080ff737fb5368a325abeb505fb5697d95cf3b3d664a11e0b66e819207b9"
     },
@@ -13663,7 +13663,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-04T20:57:43.941Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-b19fd53c6d8b3122f8504630f7a3794e52930efba4362c464c865d6fb2d496d3"
     },
@@ -13677,7 +13677,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-05T07:58:55.673Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-c654da265882abb9eee896647bb06d5596e3cf2cf23c6771b31a55e7f0866082"
@@ -13692,7 +13692,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-05T07:58:55.673Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-05b0d6136790f36a1c9ae0a40721d322fdf670e5163e946638a290368908d83c"
@@ -13707,7 +13707,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-05T07:58:55.673Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-68650d33559cc4b606f3efd2e7e57c30898e77120bd24bc55a03658f4102f485"
@@ -13722,7 +13722,7 @@
       "connector": "Fierce Pharma",
       "publisher": "Fierce Pharma",
       "first_seen_at": "2026-12-05T07:58:55.673Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-719bc2b03afc3af9a987d5899253a8eea0d30ffdeb11b469928216064e58ace8"
@@ -13768,7 +13768,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-3a99d595b10b9be87ef854506a70e41fdd06c1d701fb10dd014cf1f00fa7476a"
     },
@@ -13783,7 +13783,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-7e1049c47176f48235c3e2320012d93a6249be6c3b12c6df15b7adfd19d35417"
     },
@@ -13798,7 +13798,7 @@
       "connector": "openFDA drug recalls",
       "publisher": "openFDA drug recalls",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-ad9775a6851c41d74e812031edb35088b5d98cef15bd9f75e6d25c5c4012e7d3"
     },
@@ -13812,7 +13812,7 @@
       "connector": "Fierce Pharma",
       "publisher": "Fierce Pharma",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-21cec1b19939bb233238e6b9ba5dc2e3f8ae7cf08b619ee57204b3fd7b8efdcc"
@@ -13827,7 +13827,7 @@
       "connector": "Fierce Pharma",
       "publisher": "Fierce Pharma",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-d240858947a6722c2cc5d7f38c0782909568aad8a0d8c64d33e071b27e10c24b"
@@ -13842,7 +13842,7 @@
       "connector": "Fierce Pharma",
       "publisher": "Fierce Pharma",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-9415fefb4695a5848670be9dde4261944446a676f55e3a19565e317153c2f2b4"
@@ -13857,7 +13857,7 @@
       "connector": "Fierce Pharma",
       "publisher": "Fierce Pharma",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-e41e46cd13e53586791c8e74af72e5c00e3fb87bdb42d6b50dc62eab755624ad"
@@ -13872,7 +13872,7 @@
       "connector": "Fierce Pharma",
       "publisher": "Fierce Pharma",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-9be4e7b29264e96c4917d2ca5da9b81f494ac747c632225991974f0a69a6b016"
@@ -14142,7 +14142,7 @@
       "connector": "EMA news",
       "publisher": "EMA news",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-72ced5dc04e75eab8556657b38086df848571639ec0e9e146acddb6cfd973419"
@@ -14157,7 +14157,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-62b400e5e072cd6a59861e4f9d5ad0160fb7545d74a6e214e453e4162950682c"
@@ -14172,7 +14172,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-46f720b2d13861842170c07408c838bd9ca7f907746aaab36db846b17b8caa39"
@@ -14187,7 +14187,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-e0d515c7cf03cebcf305967e321f305c2c9a9b02fcb35eed1765b1b8d6519402"
@@ -14203,7 +14203,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-e5e91b2df244e0e01cfa75cbb228af6736c986a87b7759ed333d0e608d63a115"
     },
@@ -14218,7 +14218,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-dc24caea80886bd6d0ea0cad6ef8156908c36f2b20e6eaa7b5a030881ca92fff"
     },
@@ -14233,7 +14233,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-905c76ad9027c087bcf6ca4193cc668f9b507907113a9de24d63a15dac38afc9"
     },
@@ -14248,7 +14248,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-08T02:15:20.373Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-4fcfe173baeea616a6a2d4a468aefe0ecdba044c8bae7751ca99f9fccb1d734f"
     },
@@ -14262,7 +14262,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-b1e6045f28b51ab03be8ee6d54a5f748799b34b138ba3746727965a7cb02a20b"
@@ -14277,7 +14277,7 @@
       "connector": "Contract Pharma",
       "publisher": "Contract Pharma",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-03da9ebd64be2298d8889fbb6456bc5df79b5d509eadbf384fdbd05196a40bed"
@@ -14292,7 +14292,7 @@
       "connector": "BioPharma Dive",
       "publisher": "BioPharma Dive",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-728749f0d28d5a4b42a9318e464391e62ca2a85625733307d27d8568e5326d2b"
@@ -14307,7 +14307,7 @@
       "connector": "BioPharma Dive",
       "publisher": "BioPharma Dive",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-c3b72f0f823a4814b3813a8e3ae81700679efafca3230158a9523c9e773a4a96"
@@ -14427,7 +14427,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-8616c332fb27a10d6702870723e68488a629d594deef51b18170209c51af965c"
@@ -14442,7 +14442,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-1d8c43a27aa33e3219fb2be8e176eff577f204b3dfd7a7b1e11cea0a19a6d5ff"
@@ -14457,7 +14457,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-e448a58439be903b03062d69519d6b3d142e86da768f22f65b00c0a5bca80cf8"
@@ -14472,7 +14472,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-1f006df2699ee5089c1d2b69a472b6e56c907fee82c536c2e723793e6b1b0f22"
@@ -14487,7 +14487,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-6566b86db8d294bef70746a24004c8ba5806c9b18ecd7aac9a4f720189d9560d"
@@ -14502,7 +14502,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-2e74cd9f5bdb034958fdf913812b268dc92f406c944cfb3e9adf74d6d09adbca"
@@ -14518,7 +14518,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-2b066a0b5c82738f87f64ea325b880c65da1fca7e75ec4985c02131de3c4c8f1"
     },
@@ -14533,7 +14533,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-0322b1b42e342d44877e9b850c237fcf5ae73a2e981d649a2e8fbdfd9f055182"
     },
@@ -14548,7 +14548,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-bcf4f7a4a2fd046b3ecc7de5066638ac6c908743a8d37d0503915c90b6520e93"
     },
@@ -14563,7 +14563,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-e64962529980edd5df6a6509c81c1ba18a9d66e70f1c4d947fafcc4035c7eceb"
     },
@@ -14578,7 +14578,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-ed24f63e94050c8a7790869a83bf183c901d7b0321badf8f2a11475b98c3c452"
     },
@@ -14593,7 +14593,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-37d7699e03f8f7ad9a404cadfb7425f52464a4f78aa20fc2cd4cd9c86a3d2901"
     },
@@ -14608,7 +14608,7 @@
       "connector": "openFDA drug approvals",
       "publisher": "openFDA drug approvals",
       "first_seen_at": "2026-12-08T18:43:39.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "id": "public-d400ed895bed1a44beaeffb20d9322e553370d309cb7bc512136a2a17ddd162a"
     },
@@ -14622,7 +14622,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-09T11:38:41.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-47aeb43048b1814b50dce7e968bffd68004d0b37d8f229cf801cb3817d833893"
@@ -14637,7 +14637,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-09T11:38:41.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-aa5af2187e0d852ac46eabacdad9a7ffb635a8e400a811125bb20d5e2c330c4a"
@@ -14652,7 +14652,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-09T11:38:41.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-c2c39c56bb917c0f0ce941e5e7f160ecdde0e39dbe9cedd6580b980176f5d52e"
@@ -14667,7 +14667,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-09T11:38:41.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-f87f10e9960568d21f822a635877ebe51fee09d72d986da36b81028bc39981c2"
@@ -14682,7 +14682,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-09T11:38:41.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-ebfa47528f34c0b60441e9086c6619fff6b6669b6a7f5fa83dc380d45ffa8a0b"
@@ -14697,7 +14697,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-09T11:38:41.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-f37208ba31fe75366dcc1d801a7cc6d8d8efd1d736135586198a5ae6f19c001e"
@@ -14712,7 +14712,7 @@
       "connector": "Federal Register",
       "publisher": "Federal Register",
       "first_seen_at": "2026-12-09T11:38:41.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-b3711992c590f66b88204cff841f9263bcf7bbf3fe1c516464628a94857bc7f8"
@@ -14727,7 +14727,7 @@
       "connector": "Fierce Pharma",
       "publisher": "Fierce Pharma",
       "first_seen_at": "2026-12-09T11:38:41.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-a88a997871fa424402daab384fc48a167f60f4be7aeba3d9d406375d7e93cd29"
@@ -14742,7 +14742,7 @@
       "connector": "Fierce Pharma",
       "publisher": "Fierce Pharma",
       "first_seen_at": "2026-12-09T11:38:41.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-212000bc99dfb1b61978cdc13bb42202c82de8f4b3590c37f454403dd9e0d7ca"
@@ -14757,7 +14757,7 @@
       "connector": "BioPharma Dive",
       "publisher": "BioPharma Dive",
       "first_seen_at": "2026-12-09T11:38:41.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-da7693f7e28a1a4da1b1b666c7e658c23c4a7ee11d7276585ece863c22c45bbe"
@@ -15132,7 +15132,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-09T11:38:41.828Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-7a854b79822d7a1d956769dc21a446e43249219df875406cc2bf68e553884460"
@@ -15147,7 +15147,7 @@
       "connector": "Fierce Pharma",
       "publisher": "Fierce Pharma",
       "first_seen_at": "2026-12-10T03:17:08.446Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-b1dfb9d83153e2efb4f9a859f280736d18b38235f1082aac5fc7832d705db39e"
@@ -15162,7 +15162,7 @@
       "connector": "BioPharma Dive",
       "publisher": "BioPharma Dive",
       "first_seen_at": "2026-12-10T03:17:08.446Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-c9ee4514195abdd912bc235694b7e42c3d4e3a16121169547702b3c4b9a6be6d"
@@ -15177,7 +15177,7 @@
       "connector": "BioPharma Dive",
       "publisher": "BioPharma Dive",
       "first_seen_at": "2026-12-10T03:17:08.446Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-201cb22d01e027b9ebcf5bb4a4574ca6c3a7a7bd0193ba82f9d2643f18aaaa58"
@@ -15192,7 +15192,7 @@
       "connector": "BioPharma Dive",
       "publisher": "BioPharma Dive",
       "first_seen_at": "2026-12-10T03:17:08.446Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-3e76e4ed43b85cbd74c4d1ad49ab18569d2be7910c6ad841e60cb6510c2e791b"
@@ -15207,7 +15207,7 @@
       "connector": "BioSpace business",
       "publisher": "BioSpace business",
       "first_seen_at": "2026-12-10T03:17:08.446Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-bec105c78798e2dcfa64bd8e3a21c5efef8818debf8013a325c0272ad79a3c48"
@@ -15357,7 +15357,7 @@
       "connector": "FDA drug news",
       "publisher": "FDA drug news",
       "first_seen_at": "2026-12-10T03:17:08.446Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-aed03a4181f294431c75af744b4dcd17e47a975771b482a7efb53b807d7077cc"
@@ -15372,7 +15372,7 @@
       "connector": "FDA drug news",
       "publisher": "FDA drug news",
       "first_seen_at": "2026-12-10T03:17:08.446Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-b14f5647a19c5786f525773e913dd913106265b1d1f2f0ce37781b7a5ca1e102"
@@ -15387,7 +15387,7 @@
       "connector": "FDA drug news",
       "publisher": "FDA drug news",
       "first_seen_at": "2026-12-10T03:17:08.446Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-61f89df4d5d9bd18bf1bd1564e1df384b54ede20ea98c8c8ad9ac5fab4580b90"
@@ -15402,7 +15402,7 @@
       "connector": "FDA drug news",
       "publisher": "FDA drug news",
       "first_seen_at": "2026-12-10T03:17:08.446Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-3ebbb2d99e468956e322139b95d47563313f8b0c6660f8386ff32c819a555aa5"
@@ -15417,7 +15417,7 @@
       "connector": "FDA drug news",
       "publisher": "FDA drug news",
       "first_seen_at": "2026-12-10T03:17:08.446Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-d9bc79b976244901a90c4e8304e53d689525ca79f2f541dcdf361311ff43b38b"
@@ -15612,7 +15612,7 @@
       "connector": "FDA recalls",
       "publisher": "FDA recalls",
       "first_seen_at": "2026-12-10T03:17:08.446Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-4cba0e868c0e24c36e706b0436afa4c5c0fd2c6ea46ec74f5e4ec719838cba24"
@@ -15627,7 +15627,7 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-10T03:17:08.446Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-1b04e2933cf2ce7f9449cd20b7505b0a4caaa76bbd0e6f3104387f4e2f8df8fb"
@@ -15642,147 +15642,552 @@
       "connector": "MHRA news",
       "publisher": "MHRA news",
       "first_seen_at": "2026-12-10T03:17:08.446Z",
-      "ingested_at": "2026-12-10T03:17:08.446Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
       "public_source": true,
       "date_basis": "Source-supplied publication date",
       "id": "public-5be5ede30f6c8e763cae4202afdb58acf72963b2d8fde6ec875249afe4bce606"
+    },
+    {
+      "title": "Drugmakers issue separate recalls for medication mix-up, pill discoloration",
+      "url": "https://www.fiercepharma.com/manufacturing/drugmakers-issue-separate-recalls-content-mixup-and-pill-discoloration",
+      "published_at": null,
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "Fierce Pharma manufacturing",
+      "publisher": "Fierce Pharma manufacturing",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-01fcb00d572076fa67a4f13f76979fc4e951cb002f1508718e5e68348f36ef3b"
+    },
+    {
+      "title": "FDA approves Tecvayli monotherapy for early-line multiple myeloma as J&J eyes $15B trispecific",
+      "url": "https://www.fiercepharma.com/pharma/fda-approves-tecvayli-monotherapy-early-line-multiple-myeloma-jj-eyes-15b-trispecific",
+      "published_at": null,
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "Fierce Pharma",
+      "publisher": "Fierce Pharma",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-872228ec796e4562e1346f96047fab2d1f4837cf6c10cea5928e27828a3bbcde"
+    },
+    {
+      "title": "As GSK eyes updates to legacy UK manufacturing site, job cuts could be in store",
+      "url": "https://www.fiercepharma.com/pharma/jobs-cuts-could-be-store-gsk-redirects-legacy-uk-site",
+      "published_at": null,
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "Fierce Pharma",
+      "publisher": "Fierce Pharma",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-9ca7790ea5d37fc6466f8d471e770a705fe9e0009b7a3de500c7373f2131018e"
+    },
+    {
+      "title": "Hansa's shot at US approval at risk from manufacturer warning letter, analysts say",
+      "url": "https://www.fiercepharma.com/pharma/hansas-shot-us-approval-threatened-fda-warning-letter-analysts-say",
+      "published_at": null,
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "Fierce Pharma",
+      "publisher": "Fierce Pharma",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-0818d4f5216bc0f13739d4bd182ce1e4ac5ce8f1a864a6760e5f1165a7c64ac4"
+    },
+    {
+      "title": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+      "url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+      "published_at": "2026-12-10T16:58:00.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "BioPharma Dive",
+      "publisher": "BioPharma Dive",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-ef6ffea8be8d3141dafbdb1500e8a4107c162cc75ad72080265b74c45ea578a4"
+    },
+    {
+      "title": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
+      "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
+      "published_at": "2026-12-10T16:04:00.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "BioPharma Dive",
+      "publisher": "BioPharma Dive",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-534fdd1c2b61d0389cce025bc8ee6ecd37090c3572c4a48e944bd0ac1a09763a"
+    },
+    {
+      "title": "With a year or less of cash on hand, 3 biotechs cut staff in California, Massachusetts",
+      "url": "https://www.biospace.com/job-trends/with-a-year-or-less-of-cash-on-hand-3-biotechs-cut-staff-in-california-massachusetts",
+      "published_at": "2026-12-10T20:17:44.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "BioSpace business",
+      "publisher": "BioSpace business",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-711be07b911dd647f4c7412c57e6177fdda70910067d1f3c52784a63578f0313"
+    },
+    {
+      "title": "Sanofi to examine global footprint in R&D revamp, building ‘home for drug hunters’",
+      "url": "https://www.biospace.com/business/sanofi-to-examine-global-footprint-in-r-d-revamp-building-home-for-drug-hunters",
+      "published_at": "2026-12-10T05:01:00.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "BioSpace business",
+      "publisher": "BioSpace business",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-2e9a10361b67034435b3e1935bb3d5921d6e1edc911b723eea1f7260eb09a5ff"
+    },
+    {
+      "title": "Proteomics Decoding the Unread Layer",
+      "url": "https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/",
+      "published_at": "2026-12-10T19:03:51.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "GEN",
+      "publisher": "GEN",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-5572addf0c62063f7c0119d3935e9d7a5f4ed120d843c4fa127cbf2f8c7d527f"
+    },
+    {
+      "title": "Top 50 NIH Funded Institutions of FY 2026",
+      "url": "https://www.genengnews.com/industry-news/top-50-nih-funded-institutions-of-fy-2026/",
+      "published_at": "2026-12-10T18:42:27.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "GEN",
+      "publisher": "GEN",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-4dd4c3151930c61458702a53abc1713320eb29c40ab0e95dfd5f586fd79b76d7"
+    },
+    {
+      "title": "Lipolysis Identified as a Key Protective Factor and Potential Target in Sepsis",
+      "url": "https://www.genengnews.com/topics/drug-discovery/lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis/",
+      "published_at": "2026-12-10T18:37:01.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "GEN",
+      "publisher": "GEN",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-593a38ec13da825faf19fb280b794d9648bd561223765b72b93ebb595ace081f"
+    },
+    {
+      "title": "Epigenomics Hits the Mark",
+      "url": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
+      "published_at": "2026-12-10T18:08:10.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "GEN",
+      "publisher": "GEN",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-6329145e0a5349a8f37aa2f36c0c210eed93db20200274cd857c1f9e66568984"
+    },
+    {
+      "title": "Skin Atlas Maps Out Potential Strategies vs. Eczema, Psoriasis",
+      "url": "https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/",
+      "published_at": "2026-12-10T17:03:42.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "GEN",
+      "publisher": "GEN",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-b89ed2e3bf71f198268b69ba0b72bf174a765c735f93329fab78d14ce8e27d45"
+    },
+    {
+      "title": "BMS to Acquire Halia Therapeutics for $1.8B+, Expanding Blood Cancer Pipeline",
+      "url": "https://www.genengnews.com/topics/cancer/bms-to-acquire-halia-therapeutics-for-1-8b-expanding-blood-cancer-pipeline/",
+      "published_at": "2026-12-10T16:34:08.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "GEN",
+      "publisher": "GEN",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-bb1845af87d94efbd1fc6710a0a56e64ad83b0a09b7762b68331f1ec4d4644a2"
+    },
+    {
+      "title": "SMSR Microscopy Pushing the Limits of What Is Seen&#8230; and Measured",
+      "url": "https://www.genengnews.com/topics/translational-medicine/smsr-microscopy-pushing-the-limits-of-what-is-seen-and-measured/",
+      "published_at": "2026-12-10T16:30:36.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "GEN",
+      "publisher": "GEN",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-408f32eb7142df0657f2be2b5915931492a5fbcbe32b517e4f80c35c6339dafe"
+    },
+    {
+      "title": "AI Drug Discovery Faces Its Reality Check",
+      "url": "https://www.genengnews.com/topics/artificial-intelligence/ai-drug-discovery-faces-its-reality-check/",
+      "published_at": "2026-12-10T16:01:46.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "GEN",
+      "publisher": "GEN",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-2c351e10a839e3c5695bcf1fc62060df849b825f8aabdbcb2d52fe1b0a2e66f4"
+    },
+    {
+      "title": "Tunable RNA Boosts Gene Function in Haploinsufficiencies",
+      "url": "https://www.genengnews.com/topics/genome-editing/tunable-rna-boosts-gene-function-in-haploinsufficiencies/",
+      "published_at": "2026-12-10T15:46:41.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "GEN",
+      "publisher": "GEN",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-f4fd226227ac62995d641d51cf04dc308e7121a42293de7637bf4cfea66f6a00"
+    },
+    {
+      "title": "Improving Supply Chain Resilience by Making Critical Ingredients in New Ways",
+      "url": "https://www.genengnews.com/topics/bioprocessing/improving-supply-chain-resilience-by-making-critical-ingredients-in-new-ways/",
+      "published_at": "2026-12-10T15:25:18.000Z",
+      "updated_at": null,
+      "kind": "news",
+      "publisher_country": null,
+      "connector": "GEN",
+      "publisher": "GEN",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-b4baf75c04a7de21e90e2add18f9f0be231e9b0383a0201a934d6a25a76bd31a"
+    },
+    {
+      "title": "FDA approves two additional multiple myeloma indications for talquetamab-tgvs",
+      "url": "http://www.fda.gov/drugs/cancer-approvals/fda-approves-two-additional-multiple-myeloma-indications-talquetamab-tgvs",
+      "published_at": "2026-12-10T19:39:37.000Z",
+      "updated_at": null,
+      "kind": "fda",
+      "publisher_country": "United States",
+      "connector": "FDA drug news",
+      "publisher": "FDA drug news",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-dc9654f0ef6676a2736d1567f9b0c0dd53e38c00660a85e25db0c4329d1ccfdb"
+    },
+    {
+      "title": "FDA Approves First Generic Progesterone Vaginal Gel",
+      "url": "http://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-first-generic-progesterone-vaginal-gel",
+      "published_at": "2026-12-10T19:36:51.000Z",
+      "updated_at": null,
+      "kind": "fda",
+      "publisher_country": "United States",
+      "connector": "FDA drug news",
+      "publisher": "FDA drug news",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-909cd6087dae90b77d4215608e2bb78214c4d3fe1d4d9c93196687bd75a2b6d7"
+    },
+    {
+      "title": "Generic Drug Research-Related Guidances & Reports",
+      "url": "http://www.fda.gov/drugs/generic-drugs/generic-drug-research-related-guidances-reports",
+      "published_at": "2026-12-10T19:35:08.000Z",
+      "updated_at": null,
+      "kind": "fda",
+      "publisher_country": "United States",
+      "connector": "FDA drug news",
+      "publisher": "FDA drug news",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-efe3c4c9c9ed1e2e5239b2896883aeb46656534030ce8b8f887307f157d4c178"
+    },
+    {
+      "title": "CDER Leadership Bios",
+      "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/cder-leadership-bios",
+      "published_at": "2026-12-10T19:17:20.000Z",
+      "updated_at": null,
+      "kind": "fda",
+      "publisher_country": "United States",
+      "connector": "FDA drug news",
+      "publisher": "FDA drug news",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-596b8651a3ad519e54365175aa2581e1b2cb8641027e6b116004c75867f17d10"
+    },
+    {
+      "title": "FDA approves teclistamab for relapsed or refractory multiple myeloma",
+      "url": "http://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma",
+      "published_at": "2026-12-10T18:48:38.000Z",
+      "updated_at": null,
+      "kind": "fda",
+      "publisher_country": "United States",
+      "connector": "FDA drug news",
+      "publisher": "FDA drug news",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-d32562b56a7403886f8d972bbf3ac045bafeaa31f1303b501c0b1dc8c2b8573a"
+    },
+    {
+      "title": "Science & Research | Generic Drugs",
+      "url": "http://www.fda.gov/drugs/generic-drugs/science-research-generic-drugs",
+      "published_at": "2026-12-10T17:29:29.000Z",
+      "updated_at": null,
+      "kind": "fda",
+      "publisher_country": "United States",
+      "connector": "FDA drug news",
+      "publisher": "FDA drug news",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-56a94ce797fcdbf5b1e822dda0466012a86ef11d63ca1335f532e008954f3922"
+    },
+    {
+      "title": "Data Standards Program Strategic Plan and Board",
+      "url": "http://www.fda.gov/drugs/electronic-regulatory-submission-and-review/data-standards-program-strategic-plan-and-board",
+      "published_at": "2026-12-10T15:19:54.000Z",
+      "updated_at": null,
+      "kind": "fda",
+      "publisher_country": "United States",
+      "connector": "FDA drug news",
+      "publisher": "FDA drug news",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-cd1282b40cc4e265fe7256344b43128f13bc5b1abed6ef4b6ca614a443eb99b3"
+    },
+    {
+      "title": "CDER Data Standards Program",
+      "url": "http://www.fda.gov/drugs/electronic-regulatory-submission-and-review/cder-data-standards-program",
+      "published_at": "2026-12-10T15:19:01.000Z",
+      "updated_at": null,
+      "kind": "fda",
+      "publisher_country": "United States",
+      "connector": "FDA drug news",
+      "publisher": "FDA drug news",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-99771ef1f33ecf858e0740a2887b20abcdfef1be4b45877c7f54dc039e19c842"
+    },
+    {
+      "title": "MHRA approves taletrectinib (Taldroz) for the treatment of advanced lung cancer",
+      "url": "https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
+      "published_at": null,
+      "updated_at": "2026-12-10T12:43:50.000Z",
+      "kind": "fda",
+      "publisher_country": "United Kingdom",
+      "connector": "MHRA news",
+      "publisher": "MHRA news",
+      "first_seen_at": "2026-12-10T23:01:31.967Z",
+      "ingested_at": "2026-12-10T23:01:31.967Z",
+      "public_source": true,
+      "date_basis": "Source-supplied publication date",
+      "id": "public-6ac54f2128e89ae66371f8dc52cbc77eb96b93209476d508ab6879732f652ab5"
     }
   ],
   "sources": [
     {
       "name": "Federal Register",
       "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions%5Bagencies%5D%5B%5D=food-and-drug-administration",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
       "count": 40,
       "terms": "https://www.federalregister.gov/reader-aids/developer-resources/rest-api",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "openFDA drug recalls",
       "url": "https://api.fda.gov/drug/enforcement.json?limit=40&sort=report_date:desc",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
       "count": 40,
       "terms": "https://open.fda.gov/terms/",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "Fierce Pharma manufacturing",
       "url": "https://www.fiercepharma.com/rss/manufacturing/xml",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
       "count": 25,
       "terms": "https://www.fiercepharma.com/rss/manufacturing/xml",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "Fierce Pharma",
       "url": "https://www.fiercepharma.com/rss/pharma/xml",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
-      "count": 13,
+      "count": 14,
       "terms": "https://www.fiercepharma.com/rss/pharma/xml",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "Contract Pharma",
       "url": "https://www.contractpharma.com/feed/",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
       "count": 10,
       "terms": "https://www.contractpharma.com/feed/",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "BioPharma Dive",
       "url": "https://www.biopharmadive.com/feeds/news/",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
-      "count": 9,
+      "count": 8,
       "terms": "https://www.biopharmadive.com/feeds/news/",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "BioSpace business",
       "url": "https://www.biospace.com/business.rss",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
-      "count": 4,
+      "count": 3,
       "terms": "https://www.biospace.com/business.rss",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "GEN",
       "url": "https://www.genengnews.com/feed/",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
       "count": 10,
       "terms": "https://www.genengnews.com/feed/",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "FDA press releases",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
       "count": 11,
       "terms": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "FDA drug news",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/drugs/rss.xml",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
       "count": 20,
       "terms": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/drugs/rss.xml",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "FDA recalls",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
       "count": 3,
       "terms": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "FDA inspection records",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/ora-foia-electronic-reading-room/rss.xml",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
       "count": 20,
       "terms": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/ora-foia-electronic-reading-room/rss.xml",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "EMA news",
       "url": "https://www.ema.europa.eu/en/news.xml",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
       "count": 8,
       "terms": "https://www.ema.europa.eu/en/news.xml",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "MHRA news",
       "url": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency.atom",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
       "count": 20,
       "terms": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency.atom",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     },
     {
       "name": "openFDA drug approvals",
       "url": "https://api.fda.gov/drug/drugsfda.json?search=submissions.submission_type:ORIG+AND+submissions.submission_status:AP&sort=submissions.submission_status_date:desc&limit=80",
-      "at": "2026-12-10T03:17:08.446Z",
+      "at": "2026-12-10T23:01:31.967Z",
       "status": "records retrieved",
       "count": 30,
       "terms": "https://open.fda.gov/apis/drug/drugsfda/",
-      "last_ok_at": "2026-12-10T03:17:08.446Z"
+      "last_ok_at": "2026-12-10T23:01:31.967Z"
     }
   ]
 }
